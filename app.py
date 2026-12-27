@@ -1,3 +1,4 @@
+from flask_cors import CORS
 """
 MyLearnTracker - Personal Learning Goal Tracker API
 A simple REST API to track courses you want to learn
@@ -9,6 +10,7 @@ import os
 from datetime import datetime
 
 app = Flask(__name__)
+CORS(app)
 
 # Configuration
 DATA_FILE = 'courses.json'
